@@ -83,9 +83,79 @@ function initHero(hero) {
   controls.hidden = false;
 }
 
+function initCollection(card) {
+  const rail = card.querySelector(".product-grid");
+  const products = [...rail.querySelectorAll("figure")];
+  const series = card.querySelector("h3").textContent;
+  const nav = document.createElement("div");
+  nav.className = "model-nav";
+  nav.innerHTML = `
+    <button type="button" aria-label="Предыдущая модель: ${series}" aria-controls="${rail.id}"></button>
+    <span aria-live="polite" aria-atomic="true"></span>
+    <button type="button" aria-label="Следующая модель: ${series}" aria-controls="${rail.id}"></button>`;
+  card.querySelector(".collection__heading").append(nav);
+  const counter = nav.querySelector("span");
+  const [prev, next] = nav.querySelectorAll("button");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let visible = products;
+  let current = 0;
+
+  function update(index) {
+    current = index;
+    counter.textContent = `${current + 1} / ${visible.length}`;
+  }
+
+  function move(direction) {
+    const index = (current + direction + visible.length) % visible.length;
+    rail.scrollTo({ left: index * rail.clientWidth, behavior: reduced.matches ? "instant" : "smooth" });
+  }
+
+  prev.addEventListener("click", () => move(-1));
+  next.addEventListener("click", () => move(1));
+  nav.addEventListener("keydown", event => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    if (visible.length < 2) return;
+    event.preventDefault();
+    move(event.key === "ArrowRight" ? 1 : -1);
+  });
+  rail.addEventListener("scroll", () => {
+    if (!rail.clientWidth) return;
+    const index = Math.round(rail.scrollLeft / rail.clientWidth);
+    if (index !== current && visible[index]) update(index);
+  });
+
+  return (type) => {
+    visible = products.filter(product => type === "all" || product.dataset.type === type);
+    card.hidden = !visible.length;
+    products.forEach(product => product.hidden = !visible.includes(product));
+    nav.hidden = visible.length < 2;
+    card.classList.toggle("has-nav", !nav.hidden);
+    rail.scrollLeft = 0;
+    if (visible.length) update(0);
+  };
+}
+
+function initCatalog(catalog) {
+  const filters = catalog.querySelector(".catalog__filters");
+  const buttons = filters.querySelectorAll("button");
+  const series = catalog.querySelector(".catalog__series");
+  const cards = [...series.querySelectorAll(".collection")];
+  const collections = cards.map(initCollection);
+  function select(button) {
+    buttons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+    collections.forEach(filter => filter(button.dataset.filter));
+    series.classList.toggle("single-match", cards.filter(card => !card.hidden).length === 1);
+  }
+  buttons.forEach(button => button.addEventListener("click", () => select(button)));
+  select(buttons[0]);
+  filters.hidden = false;
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const hero = document.querySelector(".hero");
   if (hero) initHero(hero);
+  const catalog = document.querySelector("#catalog");
+  if (catalog) initCatalog(catalog);
 
   const header = document.querySelector(".site-header");
   const toggle = document.querySelector(".menu-toggle");
@@ -130,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { threshold: 0.03 },
   );
 
-  document.querySelectorAll(".section, .collection").forEach((section) => {
+  document.querySelectorAll(".section").forEach((section) => {
     section.classList.add("reveal");
     observer.observe(section);
   });

@@ -31,8 +31,8 @@
       type="image/webp"
       fetchpriority="high"
     />
-    <link rel="stylesheet" href="./style.css?v=interiors-2" />
-    <script src="script.js?v=interiors-2" defer></script>
+    <link rel="stylesheet" href="./style.css?v=collections-1" />
+    <script src="script.js?v=collections-1" defer></script>
     <script src="analytics.js?v=20261113" defer></script>
     <script type="application/ld+json">
       {
@@ -163,187 +163,207 @@
         class="catalog section section--soft"
         aria-labelledby="catalog-title"
       >
-        <div class="section-heading section-heading--split">
-          <div>
+        <div class="catalog__toolbar">
+          <div class="section-heading">
             <p class="eyebrow">Коллекции</p>
             <h2 id="catalog-title">Каталог OVIVO</h2>
           </div>
-          <p>
-            Выберите серию, подходящую по форме, цвету и характеру интерьера.
-          </p>
+          <div class="catalog__filters" role="group" aria-label="Тип изделия" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">Все серии</button>
+            <button type="button" data-filter="socket" aria-pressed="false">Розетки</button>
+            <button type="button" data-filter="switch" aria-pressed="false">Выключатели</button>
+            <button type="button" data-filter="extension" aria-pressed="false">Удлинители и колодки</button>
+          </div>
         </div>
-
-        <article class="collection" aria-labelledby="loft-title">
-          <div class="collection__heading"><p>Мягкая геометрия</p><h3 id="loft-title">Серия Loft</h3></div>
-          <div class="product-grid product-grid--loft" id="loft-switches">
-            <figure class="switch-card">
+        <div class="catalog__series">
+          <article class="collection" aria-labelledby="loft-title">
+            <div class="collection__heading">
+              <div>
+                <h3 id="loft-title"><span class="sr-only">Серия </span>Loft</h3>
+                <p>Мягкая геометрия</p>
+              </div>
+            </div>
+            <div class="product-grid" id="loft-switches">
+              <figure data-type="switch">
                 <img src="./assets/images/loft-white-single-framed.webp" width="1080" height="1080" alt="Выключатель OVIVO Loft, 1 клавиша, белый, с рамкой" loading="lazy" />
-                <figcaption><span class="product-title">Выключатель, 1 клавиша</span><div class="product-links">
-                  <a class="product-source" href="https://www.maxidom.ru/catalog/vyklyuchateli-vstraivaemye/1001430035/" target="_blank" rel="noopener noreferrer" aria-label="Выключатель OVIVO Loft, 1 клавиша, белый, с рамкой в Максидоме — откроется в новой вкладке">В Максидоме ↗</a>
-                  <a class="product-source" href="https://www.maxidom.ru/catalog/ramki-dlya-rozetok-vyklyuchateley-nakladki-dekorativnye/1001430059/" target="_blank" rel="noopener noreferrer" aria-label="Рамка Loft, белый, в Максидоме — откроется в новой вкладке">Рамка ↗</a>
-                </div></figcaption>
+                <figcaption>
+                  <span class="product-title">Выключатель</span>
+                  <span class="product-note" data-tone="white">Белый · 1 клавиша</span>
+                  <div class="product-links">
+                    <a class="product-source" href="https://www.maxidom.ru/catalog/vyklyuchateli-vstraivaemye/1001430035/" target="_blank" rel="noopener noreferrer" aria-label="Выключатель OVIVO Loft, 1 клавиша, белый, с рамкой в Максидоме — откроется в новой вкладке">В Максидоме</a>
+                    <a class="product-source" href="https://www.maxidom.ru/catalog/ramki-dlya-rozetok-vyklyuchateley-nakladki-dekorativnye/1001430059/" target="_blank" rel="noopener noreferrer" aria-label="Рамка Loft, белый, в Максидоме — откроется в новой вкладке">Рамка</a>
+                    <a class="model-link" href="loft.html">Вся серия</a>
+                  </div>
+                </figcaption>
               </figure>
-            <figure><img src="./assets/images/loft-socket-beige.webp" width="1080" height="1080" alt="Розетка Loft кремовая с заземлением и защитными шторками, с рамкой" loading="lazy" /><figcaption><span class="product-title">Розетка</span><span class="product-note">С заземлением и защитными шторками</span><div class="product-links"><a class="product-source" href="https://www.maxidom.ru/catalog/rozetki-vstraivaemye/1001430054/" target="_blank" rel="noopener noreferrer" aria-label="Кремовая розетка Loft с заземлением и защитными шторками в Максидоме — откроется в новой вкладке">В Максидоме ↗</a><a class="product-source" href="https://www.maxidom.ru/catalog/ramki-dlya-rozetok-vyklyuchateley-nakladki-dekorativnye/1001430060/" target="_blank" rel="noopener noreferrer" aria-label="Кремовая рамка Loft в Максидоме — откроется в новой вкладке">Рамка ↗</a></div></figcaption></figure>
-            <figure class="switch-card">
+              <figure data-type="socket">
+                <img src="./assets/images/loft-socket-beige.webp" width="1080" height="1080" alt="Розетка Loft кремовая с заземлением и защитными шторками, с рамкой" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Розетка</span>
+                  <span class="product-note" data-tone="cream">Кремовая · Заземление и шторки</span>
+                  <div class="product-links">
+                    <a class="product-source" href="https://www.maxidom.ru/catalog/rozetki-vstraivaemye/1001430054/" target="_blank" rel="noopener noreferrer" aria-label="Кремовая розетка Loft с заземлением и защитными шторками в Максидоме — откроется в новой вкладке">В Максидоме</a>
+                    <a class="product-source" href="https://www.maxidom.ru/catalog/ramki-dlya-rozetok-vyklyuchateley-nakladki-dekorativnye/1001430060/" target="_blank" rel="noopener noreferrer" aria-label="Кремовая рамка Loft в Максидоме — откроется в новой вкладке">Рамка</a>
+                    <a class="model-link" href="loft.html">Вся серия</a>
+                  </div>
+                </figcaption>
+              </figure>
+              <figure data-type="switch">
                 <img src="./assets/images/loft-black-single-framed.webp" width="1080" height="1080" alt="Выключатель OVIVO Loft, 1 клавиша, чёрный, с рамкой" loading="lazy" />
-                <figcaption><span class="product-title">Выключатель, 1 клавиша</span><div class="product-links">
-                  <a class="product-source" href="https://www.maxidom.ru/catalog/vyklyuchateli-vstraivaemye/1001453058/" target="_blank" rel="noopener noreferrer" aria-label="Выключатель OVIVO Loft, 1 клавиша, чёрный, с рамкой в Максидоме — откроется в новой вкладке">В Максидоме ↗</a>
-                  <a class="product-source" href="https://www.maxidom.ru/catalog/ramki-dlya-rozetok-vyklyuchateley-nakladki-dekorativnye/1001548038/" target="_blank" rel="noopener noreferrer" aria-label="Рамка Loft, чёрный, в Максидоме — откроется в новой вкладке">Рамка ↗</a>
-                </div></figcaption>
-              </figure>
-          </div>
-          <a class="collection-page-link" href="loft.html">Смотреть розетки, выключатели и рамки Loft</a>
-        </article>
-
-        <article class="collection" aria-labelledby="grano-title">
-          <div class="collection__heading">
-            <p>Чёткие линии</p>
-            <h3 id="grano-title">Серия Grano</h3>
-          </div>
-          <div class="product-grid product-grid--balanced">
-
-            <figure>
-              <img
-                src="./assets/images/grano-socket-black.webp"
-                width="1080"
-                height="1080"
-                alt="Розетка Grano чёрного цвета"
-                loading="lazy"
-              />
-              <figcaption>Розетка, чёрная</figcaption>
-            </figure>
-
-            <figure>
-              <img
-                src="./assets/images/grano-socket-white.webp"
-                width="1080"
-                height="1080"
-                alt="Розетка Grano белого цвета"
-                loading="lazy"
-              />
-              <figcaption>Розетка, белая</figcaption>
-            </figure>
-            <figure>
-              <img
-                src="./assets/images/grano-socket-smoke.webp"
-                width="1080"
-                height="1080"
-                alt="Розетка Grano дымчатого цвета"
-                loading="lazy"
-              />
-              <figcaption>Розетка, дымчатая</figcaption>
-            </figure>
-          </div>
-          <a class="collection-page-link" href="grano.html">Смотреть коллекцию Grano и артикулы</a>
-        </article>
-
-        <div class="collection-pair">
-          <article
-            class="collection collection--compact"
-            aria-labelledby="quantum-title"
-          >
-            <div class="collection__heading">
-              <p>Строгий контур</p>
-              <h3 id="quantum-title">Серия Quantum</h3>
-            </div>
-            <div class="product-grid product-grid--single">
-              <figure>
-                <img
-                  src="./assets/images/quantum-socket-black.webp"
-                  width="1080"
-                  height="1080"
-                  alt="Розетка Quantum чёрного цвета"
-                  loading="lazy"
-                />
-                <figcaption>Розетка, чёрная</figcaption>
-              </figure>
-
-            </div>
-          </article>
-          <article
-            class="collection collection--compact"
-            aria-labelledby="orient-title"
-          >
-            <div class="collection__heading">
-              <p>Выразительная форма</p>
-              <h3 id="orient-title">Серия Orient</h3>
-            </div>
-            <div class="product-grid product-grid--single">
-              <figure>
-                <img
-                  src="./assets/images/orient-socket.webp"
-                  width="1080"
-                  height="1080"
-                  alt="Розетка Orient"
-                  loading="lazy"
-                />
-                <figcaption>Розетка Orient</figcaption>
-              </figure>
-
-            </div>
-          </article>
-        </div>
-
-        <div class="collection-pair">
-          <article
-            class="collection collection--compact"
-            aria-labelledby="kassia-title"
-          >
-            <div class="collection__heading">
-              <p>Для повседневных задач</p>
-              <h3 id="kassia-title">Серия Kassia</h3>
-            </div>
-            <div class="product-grid product-grid--two">
-              <figure>
-                <img
-                  src="./assets/images/kassia-socket-block.webp"
-                  width="1080"
-                  height="1080"
-                  alt="Колодка Kassia"
-                  loading="lazy"
-                />
-                <figcaption>Колодка</figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="./assets/images/kassia-extension-cord.webp"
-                  width="1080"
-                  height="1080"
-                  alt="Удлинитель Kassia"
-                  loading="lazy"
-                />
-                <figcaption>Удлинитель</figcaption>
+                <figcaption>
+                  <span class="product-title">Выключатель</span>
+                  <span class="product-note" data-tone="black">Чёрный · 1 клавиша</span>
+                  <div class="product-links">
+                    <a class="product-source" href="https://www.maxidom.ru/catalog/vyklyuchateli-vstraivaemye/1001453058/" target="_blank" rel="noopener noreferrer" aria-label="Выключатель OVIVO Loft, 1 клавиша, чёрный, с рамкой в Максидоме — откроется в новой вкладке">В Максидоме</a>
+                    <a class="product-source" href="https://www.maxidom.ru/catalog/ramki-dlya-rozetok-vyklyuchateley-nakladki-dekorativnye/1001548038/" target="_blank" rel="noopener noreferrer" aria-label="Рамка Loft, чёрный, в Максидоме — откроется в новой вкладке">Рамка</a>
+                    <a class="model-link" href="loft.html">Вся серия</a>
+                  </div>
+                </figcaption>
               </figure>
             </div>
           </article>
-          <article
-            class="collection collection--compact"
-            aria-labelledby="xone-title"
-          >
+
+          <article class="collection" aria-labelledby="grano-title">
             <div class="collection__heading">
-              <p>Лаконичные детали</p>
-              <h3 id="xone-title">Серия X‑one</h3>
+              <div>
+                <h3 id="grano-title"><span class="sr-only">Серия </span>Grano</h3>
+                <p>Чёткие линии</p>
+              </div>
             </div>
-            <div class="product-grid product-grid--two">
-              <figure>
-                <img
-                  src="./assets/images/x-one-product.webp"
-                  width="1080"
-                  height="1080"
-                  alt="Двойная розетка X-one: открытые гнёзда и закрытые крышки"
-                  loading="lazy"
-                />
-                <figcaption>Двойная розетка с крышками</figcaption>
+            <div class="product-grid" id="grano-models">
+              <figure data-type="socket">
+                <img src="./assets/images/grano-socket-black.webp" width="1080" height="1080" alt="Двойная розетка Grano чёрного цвета" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Двойная розетка</span>
+                  <span class="product-note" data-tone="black">Чёрная</span>
+                  <div class="product-links">
+                    <a class="model-link" href="grano.html">Вся серия Grano</a>
+                  </div>
+                </figcaption>
               </figure>
-              <figure>
-                <img
-                  src="./assets/images/x-one-interior.webp"
-                  width="1080"
-                  height="1080"
-                  alt="Одинарная розетка X-one: открытое гнездо и закрытая крышка"
-                  loading="lazy"
-                />
-                <figcaption>Одинарная розетка с крышкой</figcaption>
+              <figure data-type="socket">
+                <img src="./assets/images/grano-socket-white.webp" width="1080" height="1080" alt="Розетка Grano белого цвета" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Одинарная розетка</span>
+                  <span class="product-note" data-tone="white">Белая</span>
+                  <div class="product-links">
+                    <a class="model-link" href="grano.html">Вся серия Grano</a>
+                  </div>
+                </figcaption>
+              </figure>
+              <figure data-type="socket">
+                <img src="./assets/images/grano-socket-smoke.webp" width="1080" height="1080" alt="Розетка Grano дымчатого цвета" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Одинарная розетка</span>
+                  <span class="product-note" data-tone="smoke">Дымчатая</span>
+                  <div class="product-links">
+                    <a class="model-link" href="grano.html">Вся серия Grano</a>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="collection" aria-labelledby="quantum-title">
+            <div class="collection__heading">
+              <div>
+                <h3 id="quantum-title"><span class="sr-only">Серия </span>Quantum</h3>
+                <p>Строгий контур</p>
+              </div>
+            </div>
+            <div class="product-grid" id="quantum-models">
+              <figure data-type="socket">
+                <img src="./assets/images/quantum-socket-black.webp" width="1080" height="1080" alt="Розетка Quantum чёрного цвета" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Розетка</span>
+                  <span class="product-note" data-tone="black">Чёрная · Рельефная рамка</span>
+                  <div class="product-links">
+                    <a class="model-link" href="#partners">Где купить</a>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="collection" aria-labelledby="orient-title">
+            <div class="collection__heading">
+              <div>
+                <h3 id="orient-title"><span class="sr-only">Серия </span>Orient</h3>
+                <p>Выразительная форма</p>
+              </div>
+            </div>
+            <div class="product-grid" id="orient-models">
+              <figure data-type="socket">
+                <img src="./assets/images/orient-socket.webp" width="1080" height="1080" alt="Розетка Orient" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Розетка</span>
+                  <span class="product-note" data-tone="graphite">Декоративная рамка с орнаментом</span>
+                  <div class="product-links">
+                    <a class="model-link" href="#partners">Где купить</a>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="collection" aria-labelledby="kassia-title">
+            <div class="collection__heading">
+              <div>
+                <h3 id="kassia-title"><span class="sr-only">Серия </span>Kassia</h3>
+                <p>Для повседневных задач</p>
+              </div>
+            </div>
+            <div class="product-grid" id="kassia-models">
+              <figure data-type="extension">
+                <img src="./assets/images/kassia-socket-block.webp" width="1080" height="1080" alt="Колодка Kassia" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Колодка</span>
+                  <span class="product-note" data-tone="white">Белая · 3 гнезда</span>
+                  <div class="product-links">
+                    <a class="model-link" href="#partners">Где купить</a>
+                  </div>
+                </figcaption>
+              </figure>
+              <figure data-type="extension">
+                <img src="./assets/images/kassia-extension-cord.webp" width="1080" height="1080" alt="Удлинитель Kassia" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Удлинитель</span>
+                  <span class="product-note" data-tone="white">Белый · 3 гнезда с выключателем</span>
+                  <div class="product-links">
+                    <a class="model-link" href="#partners">Где купить</a>
+                  </div>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="collection" aria-labelledby="xone-title">
+            <div class="collection__heading">
+              <div>
+                <h3 id="xone-title"><span class="sr-only">Серия </span>X‑one</h3>
+                <p>Лаконичные детали</p>
+              </div>
+            </div>
+            <div class="product-grid" id="xone-models">
+              <figure data-type="socket">
+                <img src="./assets/images/x-one-product.webp" width="1080" height="1080" alt="Двойная розетка X-one: открытые гнёзда и закрытые крышки" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Двойная розетка</span>
+                  <span class="product-note" data-tone="graphite">С защитными крышками</span>
+                  <div class="product-links">
+                    <a class="model-link" href="#partners">Где купить</a>
+                  </div>
+                </figcaption>
+              </figure>
+              <figure data-type="socket">
+                <img src="./assets/images/x-one-interior.webp" width="1080" height="1080" alt="Одинарная розетка X-one: открытое гнездо и закрытая крышка" loading="lazy" />
+                <figcaption>
+                  <span class="product-title">Одинарная розетка</span>
+                  <span class="product-note" data-tone="grey">С защитной крышкой</span>
+                  <div class="product-links">
+                    <a class="model-link" href="#partners">Где купить</a>
+                  </div>
+                </figcaption>
               </figure>
             </div>
           </article>
