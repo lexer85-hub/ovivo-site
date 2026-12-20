@@ -26,13 +26,13 @@
     <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
     <link
       rel="preload"
-      href="./assets/images/hero-background-mirrored.webp"
+      href="./assets/images/hero-loft-industrial.webp"
       as="image"
       type="image/webp"
       fetchpriority="high"
     />
-    <link rel="stylesheet" href="./style.css?v=catalog-20261220" />
-    <script src="script.js?v=2" defer></script>
+    <link rel="stylesheet" href="./style.css?v=interiors-1" />
+    <script src="script.js?v=interiors-1" defer></script>
     <script src="analytics.js?v=20261113" defer></script>
     <script type="application/ld+json">
       {
@@ -116,12 +116,45 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero__content">
           <p class="eyebrow">Электроустановочные изделия</p>
-          <h1 id="hero-title">Розетки и выключатели OVIVO</h1>
+          <h1 id="hero-title">Розетки и<br />выключатели OVIVO</h1>
           <p>
-            Современные решения для дома и бизнеса: продуманный дизайн, удобный
-            монтаж и надёжность в каждой детали.
+            Шесть коллекций для дома и бизнеса.<br />
+            От мягких форм до строгих линий.
           </p>
-          <a class="button button--light" href="#catalog">Смотреть коллекции</a>
+          <a class="button" href="#catalog">Смотреть коллекции
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="hero__gallery" role="group" aria-label="Изделия OVIVO в интерьере" aria-roledescription="Карусель">
+          <div class="hero__images">
+            <figure class="hero__slide" aria-hidden="false" data-series="Loft">
+              <img src="./assets/images/hero-loft-industrial.webp" width="1962" height="801"
+                alt="Чёрный двухклавишный выключатель OVIVO Loft на бетонной стене в лофте" fetchpriority="high" />
+            </figure>
+            <figure class="hero__slide" aria-hidden="true" data-series="Grano">
+              <img src="./assets/images/hero-grano.webp" width="1962" height="801"
+                alt="Белая розетка Grano над деревянной столешницей на кухне" fetchpriority="low" />
+            </figure>
+            <figure class="hero__slide" aria-hidden="true" data-series="Quantum">
+              <img src="./assets/images/hero-quantum.webp" width="1960" height="802"
+                alt="Чёрная розетка Quantum в интерьере спальни" fetchpriority="low" />
+            </figure>
+          </div>
+          <div class="hero__controls" hidden>
+            <button type="button" class="hero__toggle" aria-label="Приостановить показ">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path class="hero__pause" d="M8 5v14m8-14v14"/>
+                <path class="hero__play" d="M7 5l11 7-11 7z"/>
+              </svg>
+            </button>
+            <button type="button" class="hero__prev" aria-label="Предыдущий кадр">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+            </button>
+            <button type="button" class="hero__next" aria-label="Следующий кадр">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+            </button>
+            <span class="hero__caption" aria-live="off" aria-atomic="true"></span>
+          </div>
         </div>
       </section>
 
@@ -452,6 +485,12 @@
         <div class="section-heading">
           <p class="eyebrow">Реквизиты</p>
           <h2 id="legal-title">ООО «Инсталл»</h2>
+          <a class="button" href="./downloads/ovivo-requisites.pdf" download="Реквизиты ООО Инсталл.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+            </svg>
+            Скачать реквизиты · PDF
+          </a>
         </div>
         <dl class="legal-details__grid">
           <div>
@@ -462,11 +501,11 @@
             <dt>КПП</dt>
             <dd>772401001</dd>
           </div>
-          <div>
+          <div class="legal-details__number">
             <dt>ОГРН</dt>
             <dd>1247700667576</dd>
           </div>
-          <div>
+          <div class="legal-details__number">
             <dt>Расчётный счёт</dt>
             <dd>40702810120000146555</dd>
           </div>
