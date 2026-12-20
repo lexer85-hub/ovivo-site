@@ -31,7 +31,7 @@
       type="image/webp"
       fetchpriority="high"
     />
-    <link rel="stylesheet" href="./style.css?v=contacts-1" />
+    <link rel="stylesheet" href="./style.css?v=contacts-2" />
     <script src="script.js?v=menu-1" defer></script>
     <script src="analytics.js?v=20261113" defer></script>
     <script type="application/ld+json">
@@ -540,52 +540,33 @@
     </main>
 
     <footer id="contacts" class="site-footer">
-      <div class="footer-contacts">
-        <div class="footer-call">
-          <h2 class="eyebrow">Контакты</h2>
-          <a class="footer-phone" href="tel:+79650186186">+7 965 018 61 86</a>
-          <a class="footer-chat" href="https://wa.me/79650186186" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M21.5 11.6a9.5 9.5 0 0 1-14 8.4L2 21.5l1.5-5.3A9.5 9.5 0 1 1 21.5 11.6Z"/>
-              <path d="M8.6 7.3 7 8.4c-.5.4 0 2.4 2.7 5.2s4.8 3.3 5.3 2.8l1.4-1.6-2.6-1.6-1.1.9a10 10 0 0 1-3.1-3.2l.8-1.1-1.8-2.5Z"/>
-            </svg>
-            Написать в WhatsApp
-          </a>
-        </div>
-        <dl class="footer-directory">
-          <div>
-            <dt id="director-title">Генеральный директор</dt>
-            <dd>
-              Ирина Васильевна Кузнецова
-              <a href="mailto:russia@gunsanelectric.ru">russia@gunsanelectric.ru</a>
-            </dd>
-          </div>
-          <div class="footer-purchase">
-            <dt id="purchase-title">Отдел закупок</dt>
-            <dd>
-              <a href="tel:+79650186186" aria-label="Позвонить в отдел закупок">
-                Позвонить
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="m7 3 3 5-2 2c1.5 3 3 4.5 6 6l2-2 5 3-1 3c-.2.5-.7 1-1.5 1C10.8 20 4 13.2 3 5.5c0-.8.5-1.3 1-1.5Z"/>
-                </svg>
-              </a>
-            </dd>
-          </div>
-          <div>
-            <dt id="sales-title">Отдел продаж</dt>
-            <dd><a href="mailto:russia@ovivoelectric.ru">russia@ovivoelectric.ru</a></dd>
-          </div>
-          <div>
-            <dt id="address-title">Производство</dt>
-            <dd>
-              <a href="https://yandex.ru/maps/?text=Москва%2C%20Каширское%20шоссе%2C%201к2"
-                 target="_blank" rel="noopener noreferrer" aria-label="Москва, Каширское шоссе, дом 1, корпус 2 — открыть на Яндекс Картах">
-                Москва, Каширское ш., д.&nbsp;1, к.&nbsp;2
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13" /></svg>
-              </a>
-            </dd>
-          </div>
-        </dl>
+      <div class="footer-heading">
+        <h2>Контакты</h2>
+        <a href="https://wa.me/79650186186" target="_blank" rel="noopener noreferrer"
+           aria-label="Написать в WhatsApp"><span>Написать в&nbsp;</span>WhatsApp</a>
+      </div>
+      <div class="footer-grid">
+        <section aria-labelledby="director-title">
+          <h3 id="director-title">Генеральный директор</h3>
+          <p>Ирина Васильевна Кузнецова</p>
+          <a href="mailto:russia@gunsanelectric.ru">russia@gunsanelectric.ru</a>
+        </section>
+        <section aria-labelledby="purchase-title">
+          <h3 id="purchase-title">Отдел закупок</h3>
+          <a href="tel:+79650186186">+7 965 018 61 86</a>
+        </section>
+        <section aria-labelledby="sales-title">
+          <h3 id="sales-title">Отдел продаж</h3>
+          <a href="mailto:russia@ovivoelectric.ru">russia@ovivoelectric.ru</a>
+        </section>
+        <section aria-labelledby="address-title">
+          <h3 id="address-title">Производство</h3>
+          <address>
+            <a href="https://yandex.ru/maps/?text=Москва%2C%20Каширское%20шоссе%2C%201к2"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Москва, Каширское шоссе, дом 1, корпус 2 — открыть на Яндекс Картах">Москва, Каширское ш., д.&nbsp;1, к.&nbsp;2</a>
+          </address>
+        </section>
       </div>
       <div class="footer-bottom">
         <a class="logo" href="#top" aria-label="OVIVO Electric — главная">
