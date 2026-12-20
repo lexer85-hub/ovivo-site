@@ -16,8 +16,18 @@ function initHero(hero) {
   }
 
   function show(index) {
+    // При быстром перелистывании продолжаем с текущей прозрачности всех кадров.
+    const fade = index !== current && !motion.matches;
+    const opacity = fade ? Array.from(slides, slide => Number(getComputedStyle(slide).opacity)) : [];
     current = (index + slides.length) % slides.length;
-    slides.forEach((slide, i) => slide.setAttribute("aria-hidden", String(i !== current)));
+    slides.forEach((slide, i) => {
+      const active = i === current;
+      slide.setAttribute("aria-hidden", String(!active));
+      slide.getAnimations().forEach(animation => animation.cancel());
+      if (fade && opacity[i] !== Number(active)) {
+        slide.animate({ opacity: [opacity[i], Number(active)] }, { duration: 850, easing: "ease-in-out" });
+      }
+    });
     caption.textContent = `${current + 1} / ${slides.length}  ·  Серия ${slides[current].dataset.series}`;
     schedule();
   }

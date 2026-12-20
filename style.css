@@ -187,23 +187,26 @@ h3 {
   z-index: -1;
   max-width: 1740px;
   margin-inline: auto;
+  overflow: hidden;
+  container-type: size;
 }
 
 .hero__images::after {
   content: "";
   z-index: 2;
-  background: linear-gradient(90deg, #f5f2eb, #f5f2ebdf 23%, #f5f2eb99 36%, transparent 45%);
+  background: linear-gradient(90deg, #f5f2eb 12%, #f5f2ebdf 23%, #f5f2eb99 36%, transparent 45%);
 }
 
 .hero__slide {
+  /* Оставляем рамку правее градиента и заполняем фото до правого края. */
+  --frame-width: max(23.5cqw, 64.5cqh);
+  --frame-x: max(45% + var(--frame-width) / 2, 100% - 1.57 * var(--frame-width));
   opacity: 0;
-  transition: opacity 0s 650ms;
+  mix-blend-mode: plus-lighter;
 }
 
 .hero__slide[aria-hidden="false"] {
-  z-index: 1;
   opacity: 1;
-  transition: opacity 650ms ease;
 }
 
 .hero__slide img {
@@ -211,6 +214,34 @@ h3 {
   height: 100%;
   object-fit: cover;
   object-position: 42% center;
+}
+
+/* Положение центра рамки в исходном фото и отношение ширины фото к ширине рамки. */
+.hero__slide[data-series="Loft"] {
+  --frame-center: -58.384% -48.439%;
+  --photo-scale: calc(1962 / 513);
+}
+
+.hero__slide[data-series="Grano"] {
+  --frame-center: -65.291% -46.317%;
+  --photo-scale: calc(1962 / 418);
+}
+
+.hero__slide[data-series="Quantum"] {
+  --frame-center: -67.959% -45.511%;
+  --photo-scale: calc(1960 / 392);
+}
+
+@supports (width: 1cqw) {
+  .hero__slide img {
+    position: absolute;
+    left: var(--frame-x);
+    top: 48.5%;
+    width: calc(var(--frame-width) * var(--photo-scale));
+    max-width: none;
+    height: auto;
+    translate: var(--frame-center);
+  }
 }
 
 .hero__content {
@@ -325,7 +356,7 @@ h3 {
 
 @media (min-width: 1863px) {
   .hero__images::after {
-    background: linear-gradient(90deg, #f5f2eb 1%, #f5f2ebeb 30%, transparent 46%, transparent 92%, #f5f2eb);
+    background: linear-gradient(90deg, #f5f2eb 12%, #f5f2ebeb 30%, transparent 46%, transparent 92%, #f5f2eb);
   }
 }
 
@@ -369,6 +400,11 @@ h3 {
 
   .hero__images::after {
     display: none;
+  }
+
+  .hero__slide {
+    --frame-width: max(26.5cqw, 64.5cqh);
+    --frame-x: max(50%, 100% - 1.57 * var(--frame-width));
   }
 
   .hero__slide img {
@@ -841,11 +877,6 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
 html {
   scroll-behavior: auto;
-}
-
-.hero__slide,
-.hero__slide[aria-hidden="false"] {
-  transition: none;
 }
 
 .reveal,
