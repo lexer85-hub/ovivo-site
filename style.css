@@ -230,6 +230,65 @@ h3 {
   background: var(--soft);
 }
 
+.catalog-page-intro {
+  padding-block: clamp(32px, 6vw, 72px);
+}
+
+.catalog-page-intro h1 {
+  max-width: 22ch;
+  margin-bottom: 18px;
+}
+
+.page-breadcrumbs,
+.page-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.page-breadcrumbs {
+  margin-bottom: 22px;
+  color: #565d54;
+  font-size: .9rem;
+}
+
+.page-links {
+  margin-top: 20px;
+}
+
+.page-breadcrumbs a,
+.page-links a,
+.collection-page-link,
+.purchase-examples a {
+  color: #426322;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.page-intro-text,
+.purchase-examples p {
+  max-width: 72ch;
+}
+
+.catalog-page-section {
+  padding-block: clamp(34px, 6vw, 76px);
+}
+
+.catalog-page-section h2 {
+  margin-bottom: 20px;
+  font-size: clamp(1.7rem, 3.2vw, 2.8rem);
+}
+
+.catalog-page-section .retail-regions {
+  margin-top: 0;
+}
+
+.purchase-examples ul {
+  display: grid;
+  gap: 12px;
+  padding-inline-start: 22px;
+}
+
 .section-heading {
   display: grid;
   gap: 18px;
