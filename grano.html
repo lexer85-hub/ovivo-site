@@ -15,8 +15,8 @@
     <meta property="og:description" content="Серия OVIVO Grano. Варианты расцветок розеток, примеры артикулов с заземлением и без него, ссылки на магазины." />
     <meta property="og:image" content="https://ovivoelectric.ru/assets/images/grano-socket-white.webp" />
     <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./style.css?v=collections-1" />
-    <script src="script.js?v=collections-1" defer></script>
+    <link rel="stylesheet" href="./style.css?v=regions-1" />
+    <script src="script.js?v=menu-1" defer></script>
     <script src="analytics.js?v=20261113" defer></script>
     <script type="application/ld+json">
 {
@@ -56,7 +56,10 @@
         aria-controls="main-menu"
       >
         <span class="sr-only">Открыть меню</span>
-        <span aria-hidden="true">☰</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+          <path d="m5 5 14 14M19 5 5 19" />
+        </svg>
       </button>
       <nav id="main-menu" class="main-nav" aria-label="Основная навигация">
         <a href="./#catalog">Каталог</a>
@@ -65,21 +68,20 @@
         <a href="./#contacts">Контакты</a>
       </nav>
       <div class="header-contacts" aria-label="Быстрые контакты">
-        <a
-          href="mailto:russia@ovivoelectric.ru"
-          aria-label="Написать по электронной почте"
-          ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M3 6.5h18v12H3z" />
-            <path d="m4 8 8 6 8-6" />
-          </svg></a
-        >
-        <a href="tel:+79650186186" aria-label="Позвонить"
-          ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <a href="mailto:russia@ovivoelectric.ru" aria-label="Написать на russia@ovivoelectric.ru">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
+            <path d="m3.5 6.5 8.5 6 8.5-6" />
+          </svg>
+        </a>
+        <a class="header-phone" href="tel:+79650186186" aria-label="Позвонить: +7 965 018 61 86">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path
               d="M7.2 3.5 4.6 4.8c-.8.4-1.2 1.3-1 2.2 1.2 6.7 6.7 12.2 13.4 13.4.9.2 1.8-.2 2.2-1l1.3-2.6-4.5-2.1-1.3 2.1c-3.3-1.2-6.3-4.2-7.5-7.5L9.3 8z"
             />
-          </svg></a
-        >
+          </svg>
+          <span>+7 965 018 61 86</span>
+        </a>
       </div>
     </header>
     <main id="top">
@@ -137,10 +139,17 @@
     </main>
     <footer class="site-footer">
       <div class="footer-bottom">
-        <a href="./" aria-label="OVIVO Electric — главная"><img src="./assets/images/ovivo-logo.png" width="1080" height="1080" alt="OVIVO Electric" /></a>
-        <a href="privacy.html">Конфиденциальность</a>
-        <button class="analytics-settings" type="button" hidden>Настройки аналитики</button>
-        <a href="#top">Наверх ↑</a>
+        <a class="logo" href="./" aria-label="OVIVO Electric — главная">
+          <img src="./assets/images/ovivo-logo.png" width="1080" height="1080" alt="OVIVO Electric" />
+        </a>
+        <div class="footer-service">
+          <a href="privacy.html">Конфиденциальность</a>
+          <button class="analytics-settings" type="button" hidden>Настройки аналитики</button>
+        </div>
+        <a class="back-top" href="#top">
+          Наверх
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7" /></svg>
+        </a>
       </div>
     </footer>
 <section class="analytics-banner" id="analytics-banner" role="region" aria-labelledby="analytics-title" data-nosnippet hidden>

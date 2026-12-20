@@ -14,8 +14,8 @@
     <meta property="og:title" content="Где купить розетки и выключатели OVIVO в России — магазины и регионы" />
     <meta property="og:description" content="Где купить продукцию OVIVO в России. Ссылки на Максидом, ВИМОС и ВсеИнструменты.ру, примеры товаров по регионам, подбор коллекций Loft и Grano." />
     <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./style.css?v=catalog-20261220" />
-    <script src="script.js?v=2" defer></script>
+    <link rel="stylesheet" href="./style.css?v=regions-1" />
+    <script src="script.js?v=menu-1" defer></script>
     <script src="analytics.js?v=20261113" defer></script>
     <script type="application/ld+json">
 {
@@ -55,7 +55,10 @@
         aria-controls="main-menu"
       >
         <span class="sr-only">Открыть меню</span>
-        <span aria-hidden="true">☰</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+          <path d="m5 5 14 14M19 5 5 19" />
+        </svg>
       </button>
       <nav id="main-menu" class="main-nav" aria-label="Основная навигация">
         <a href="./#catalog">Каталог</a>
@@ -64,21 +67,20 @@
         <a href="./#contacts">Контакты</a>
       </nav>
       <div class="header-contacts" aria-label="Быстрые контакты">
-        <a
-          href="mailto:russia@ovivoelectric.ru"
-          aria-label="Написать по электронной почте"
-          ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M3 6.5h18v12H3z" />
-            <path d="m4 8 8 6 8-6" />
-          </svg></a
-        >
-        <a href="tel:+79650186186" aria-label="Позвонить"
-          ><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <a href="mailto:russia@ovivoelectric.ru" aria-label="Написать на russia@ovivoelectric.ru">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
+            <path d="m3.5 6.5 8.5 6 8.5-6" />
+          </svg>
+        </a>
+        <a class="header-phone" href="tel:+79650186186" aria-label="Позвонить: +7 965 018 61 86">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path
               d="M7.2 3.5 4.6 4.8c-.8.4-1.2 1.3-1 2.2 1.2 6.7 6.7 12.2 13.4 13.4.9.2 1.8-.2 2.2-1l1.3-2.6-4.5-2.1-1.3 2.1c-3.3-1.2-6.3-4.2-7.5-7.5L9.3 8z"
             />
-          </svg></a
-        >
+          </svg>
+          <span>+7 965 018 61 86</span>
+        </a>
       </div>
     </header>
     <main id="top">
@@ -88,8 +90,12 @@
           <span aria-current="page">Где купить</span>
         </nav>
         <h1 id="retail-title">Где купить розетки и выключатели OVIVO</h1>
-        <p class="page-intro-text">Продукцию OVIVO продают магазины-партнёры. Выберите город на сайте магазина и проверьте наличие, цену, самовывоз или доставку для нужной модели.</p>
-        <p class="page-links"><a href="loft.html">Коллекция Loft</a><a href="grano.html">Коллекция Grano</a></p>
+        <p class="page-intro-text">Выберите магазин или перейдите к&nbsp;примерам товаров в&nbsp;своём регионе. Цены, наличие и&nbsp;самовывоз зависят от&nbsp;города.</p>
+        <p class="page-links">
+          <a class="button" href="#regions">Регионы продаж</a>
+          <a href="loft.html">Коллекция Loft</a>
+          <a href="grano.html">Коллекция Grano</a>
+        </p>
       </section>
       <section class="section section--soft catalog-page-section purchase-examples" aria-labelledby="store-list">
         <h2 id="store-list">Магазины и каталоги</h2>
@@ -100,38 +106,68 @@
           <li><a href="https://domlenta.ru/">ДОМ Лента</a> — сайт партнёра. Ассортимент OVIVO уточняйте в выбранном магазине.</li>
         </ul>
       </section>
-      <section class="section catalog-page-section" aria-label="Примеры регионов продаж">
-        <div class="retail-regions">
-          <h3>Регионы продаж</h3>
-          <p>Продукция OVIVO продаётся в России через розничные сети и интернет-магазины. Наличие, самовывоз и доставку проверяйте у продавца для своего города.</p>
-          <ul class="retail-regions__list">
-            <li>
-              <strong>Москва и Московская область</strong>
-              <a href="https://www.vseinstrumenti.ru/brand/ovivo-2079786/">Ассортимент OVIVO во ВсеИнструменты.ру</a>
-            </li>
-            <li>
-              <strong>Санкт-Петербург</strong>
-              <a href="https://vimos.ru/product/vyklucatel-1-klavisnyj-ovivo-loft-s-indikaciej-cernyj">Выключатель OVIVO Loft в ВИМОС</a>
-            </li>
-            <li>
-              <strong>Ленинградская область</strong>
-              <a href="https://viborg.vimos.ru/product/ramka-2-posta-ovivo-loft-dymcatyjcernyj">Рамка OVIVO Loft в Выборге</a>
-            </li>
-            <li>
-              <strong>Псковская область</strong>
-              <a href="https://pskov.vimos.ru/product/rozetka-2-posta-ovivo-grano-bez-zazemlenia-cernyj">Розетка OVIVO Grano в Пскове</a>
-            </li>
-          </ul>
-          <p><strong>Другие регионы России.</strong> Выберите свой город в <a href="https://www.vseinstrumenti.ru/brand/ovivo-2079786/">каталоге OVIVO на ВсеИнструменты.ру</a> и проверьте способы получения для нужного товара.</p>
+      <section class="section retail-regions" id="regions" aria-labelledby="regions-title">
+        <div class="regions-heading">
+          <h2 id="regions-title">Регионы продаж</h2>
+          <p>Уточняйте наличие и&nbsp;доставку у&nbsp;продавца.</p>
         </div>
+        <ul class="retail-regions__list">
+          <li>
+            <a href="https://www.vseinstrumenti.ru/brand/ovivo-2079786/">
+              <img src="./assets/images/region-moscow.svg" width="96" height="64" alt="" loading="lazy" />
+              <span>
+                <strong>Москва и Московская область</strong>
+                Каталог ВсеИнструменты.ру
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://vimos.ru/product/vyklucatel-1-klavisnyj-ovivo-loft-s-indikaciej-cernyj">
+              <img src="./assets/images/region-petersburg.svg" width="96" height="64" alt="" loading="lazy" />
+              <span>
+                <strong>Санкт-Петербург</strong>
+                ВИМОС · Выключатель&nbsp;Loft
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://viborg.vimos.ru/product/ramka-2-posta-ovivo-loft-dymcatyjcernyj">
+              <img src="./assets/images/region-vyborg.svg" width="96" height="64" alt="" loading="lazy" />
+              <span>
+                <strong>Ленинградская область</strong>
+                ВИМОС, Выборг · Рамка Loft
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="https://pskov.vimos.ru/product/rozetka-2-posta-ovivo-grano-bez-zazemlenia-cernyj">
+              <img src="./assets/images/region-pskov.svg" width="96" height="64" alt="" loading="lazy" />
+              <span>
+                <strong>Псковская область</strong>
+                ВИМОС, Псков · Розетка Grano
+              </span>
+            </a>
+          </li>
+        </ul>
+        <p class="regions-other">
+          Другой регион?
+          <a href="https://www.vseinstrumenti.ru/brand/ovivo-2079786/">Ваш город на&nbsp;ВсеИнструменты.ру</a>
+        </p>
       </section>
     </main>
     <footer class="site-footer">
       <div class="footer-bottom">
-        <a href="./" aria-label="OVIVO Electric — главная"><img src="./assets/images/ovivo-logo.png" width="1080" height="1080" alt="OVIVO Electric" /></a>
-        <a href="privacy.html">Конфиденциальность</a>
-        <button class="analytics-settings" type="button" hidden>Настройки аналитики</button>
-        <a href="#top">Наверх ↑</a>
+        <a class="logo" href="./" aria-label="OVIVO Electric — главная">
+          <img src="./assets/images/ovivo-logo.png" width="1080" height="1080" alt="OVIVO Electric" />
+        </a>
+        <div class="footer-service">
+          <a href="privacy.html">Конфиденциальность</a>
+          <button class="analytics-settings" type="button" hidden>Настройки аналитики</button>
+        </div>
+        <a class="back-top" href="#top">
+          Наверх
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7" /></svg>
+        </a>
       </div>
     </footer>
 <section class="analytics-banner" id="analytics-banner" role="region" aria-labelledby="analytics-title" data-nosnippet hidden>

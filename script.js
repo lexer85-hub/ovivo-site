@@ -160,22 +160,26 @@ document.addEventListener("DOMContentLoaded", () => {
   const header = document.querySelector(".site-header");
   const toggle = document.querySelector(".menu-toggle");
   const label = toggle.querySelector(".sr-only");
-  const icon = toggle.querySelector("[aria-hidden]");
+  const nav = header.querySelector(".main-nav");
 
   const setMenu = (open) => {
     header.classList.toggle("menu-open", open);
     toggle.setAttribute("aria-expanded", String(open));
     label.textContent = open ? "Закрыть меню" : "Открыть меню";
-    icon.textContent = open ? "×" : "☰";
   };
 
   toggle.addEventListener("click", () => {
     setMenu(toggle.getAttribute("aria-expanded") !== "true");
   });
 
-  document.querySelectorAll(".main-nav a").forEach((link) => {
-    link.addEventListener("click", () => setMenu(false));
-  });
+  function closeOutsideMenu(event) {
+    if (!header.classList.contains("menu-open") || toggle.contains(event.target)) return;
+    if (!nav.contains(event.target) || (event.type === "click" && event.target.closest("a"))) {
+      setMenu(false);
+    }
+  }
+  document.addEventListener("click", closeOutsideMenu);
+  document.addEventListener("focusin", closeOutsideMenu);
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
@@ -184,9 +188,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 860) setMenu(false);
-  });
+  window.matchMedia("(max-width: 860px)").addEventListener("change", () => setMenu(false));
 
   const observer = new IntersectionObserver(
     (entries) => {
